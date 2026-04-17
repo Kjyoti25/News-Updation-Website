@@ -1,0 +1,299 @@
+/* ===== BODY ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* ===== TOPBAR ===== */
+.topbar {
+  height: 60px;
+  background: rgb(219, 161, 181);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  border-bottom: 2px solid red;
+}
+
+.navbar a {
+  margin: 10px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+/* ===== MAIN LAYOUT ===== */
+.main {
+  margin-left: 220px;
+  padding: 20px;
+  margin-top: 60px;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #a3cbee;
+  position: fixed;
+  top: 60px;
+  left: 0;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px;
+  color: white;
+}
+
+.sidebar a:hover {
+  background: red;
+}
+
+/* ===== CARDS (IMPORTANT FIX) ===== */
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* ===== FIX: HORIZONTAL GRID ===== */
+/* .row {
+  display: flex;
+  flex-wrap: wrap;
+} */
+
+/* .col-md-4 {
+  display: block;
+} */
+
+/* ===== BUTTON ===== */
+.btn {
+  background: #a3646d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: green;
+}
+
+/* ===== CATEGORY BOX ===== */
+.category-box {
+  background: #6f606f;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.category-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid black;
+}
+
+/* ===== CATEGORY LIST ===== */
+.category-list {
+  margin-top: 20px;
+  background: #c1e2ff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.category-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid peru;
+}
+
+.category-list li div {
+  display: flex;
+  gap: 10px;
+}
+
+.category-list button:first-child {
+  background: blue;
+  color: white;
+}
+
+.category-list button:last-child {
+  background: red;
+  color: white;
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+/* ===== FORM ===== */
+.form input,
+.form textarea,
+.form select {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+/* FORCE BOOTSTRAP GRID BACK */
+/* .row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col-md-4 {
+  width: 33.33% !important;
+} */
+
+@media (max-width: 768px) {
+  .col-md-4 {
+    width: 100% !important;
+  }
+}
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  /* .col-md-8,
+  .col-md-4 {
+    width: 100%;
+  } */
+
+  .navbar-nav {
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
+
+  .card img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card img {
+    height: 150px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+/* NEWS ROW BASE */
+.news-row {
+  transition: 0.3s;
+  background: white;
+}
+
+/* HOVER EFFECT */
+.news-row:hover {
+  transform: scale(1.01);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* IMAGE STYLE */
+.news-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+/* IMAGE HOVER */
+.news-img:hover {
+  transform: scale(1.05);
+}
+
+/* TITLE CENTER */
+.news-title {
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* CONTENT CENTER */
+.news-content {
+  text-align: center;
+  color: #555;
+}
+
+/* BUTTON CENTER */
+.news-row .btn {
+  margin-top: 10px;
+}
+@media (max-width: 768px) {
+  .news-img {
+    height: 180px;
+  }
+
+  .news-title {
+    font-size: 18px;
+  }
+
+  .news-content {
+    font-size: 14px;
+  }
+
+  .news-row {
+    padding: 15px;
+  }
+}
+@media (max-width: 480px) {
+  .news-img {
+    height: 150px;
+  }
+
+  .news-title {
+    font-size: 16px;
+  }
+
+  .news-content {
+    font-size: 13px;
+  }
+}

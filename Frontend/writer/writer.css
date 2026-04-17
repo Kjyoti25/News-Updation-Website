@@ -1,0 +1,427 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* LOGIN */
+.login-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.login-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+/* TOPBAR */
+.topbar {
+  height: 60px;
+  background: rgb(219, 161, 181);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+
+  position: fixed;   /* 🔥 important */
+  top: 0;
+  left: 0;
+  width: 96%;
+  z-index: 1000;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2); /* optional but nice */
+}
+
+
+.admin-info {
+  font-size: 16px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background:#a3cbee;
+  position: fixed;
+  top: 60px;
+  color: white;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px;
+  color:white
+  
+}
+
+.sidebar a:hover {
+  background:hwb(0 0% 0%);
+  color: white;
+}
+
+/* MAIN */
+.main {
+  margin-left: 220px;
+  padding: 20px;
+  margin-top: 60px;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background:#c1e2ff;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card .icon {
+  font-size: 30px;
+  color: rgb(219, 161, 181);
+};
+
+
+/* TABLE */
+.table-section {
+  margin-top: 30px;
+}
+
+table {
+  width: 100%;
+  background:rgb(233 192 206);
+  border-collapse: collapse;
+}
+
+th {
+  background: #c1e2ff;
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* STATUS */
+.status {
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: white;
+}
+
+.active {
+  background: green;
+}
+
+.pending {
+  background: orange;
+}
+
+/* FORM */
+.form input, .form textarea, .form select {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+button {
+  background:#a3646d;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+button:hover {
+  background:green;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+
+/* CATEGORY BOX */
+.category-box {
+  background:#6f606f;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+  box-shadow: 0 2px 8px lch(53.59% 0.01 296.81);
+}
+
+.category-box input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+/* CATEGORY LIST */
+.category-list {
+  margin-top: 20px;
+  background:#c1e2ff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.category-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.category-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid peru;
+}
+
+.category-list li:hover {
+  background:#8a2be226;
+}
+
+/* DELETE BUTTON */
+.category-list button {
+  background: rgb(148, 89, 89);
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.category-list button:hover {
+  background: darkred;
+}
+
+
+
+ /* NEWS FORM BOX */
+.news-form-box {
+  background:#c1e2ff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  max-width: 1100px;
+}
+
+/* INPUT GROUP */
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+/* INPUT STYLE */
+.input-group input,
+.input-group textarea,
+.input-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid rgb(187, 164, 164);
+  border-radius: 5px;
+}
+
+textarea {
+  height: 100px;
+  resize: none;
+}
+
+/* BUTTON */
+.btn {
+  background: #a3646d;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  width: 20%;
+  font-size: 16px;
+  display: block;
+  margin: 20px auto;
+}
+
+.btn:hover {
+  background:rgb(177, 192, 148);
+}    
+
+.category-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category-list li div {
+  display: flex;
+  gap: 10px;
+}
+
+.category-list button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+}
+
+.category-list button:first-child {
+  background: blue;   /* Edit */
+}
+
+.category-list button:last-child {
+  background: red;    /* Delete */
+}
+
+
+/* category */
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+}
+
+/* 🔴 TOPBAR */
+.topbar {
+  background: #c98b97;
+  color: white;
+  padding: 2px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 🔵 SIDEBAR */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #8fb1cc;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding-top: 70px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background: #6f97b8;
+}
+
+/* 🟢 MAIN CONTENT */
+.main {
+  margin-left: 220px;
+  padding: 20px;
+}
+
+/* ➕ CATEGORY INPUT BOX */
+.category-box {
+  background: #6b5a66;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.category-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+.category-box button {
+  padding: 10px 15px;
+  background: #d07c83;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.category-box button:hover {
+  background: #b8656c;
+}
+
+/* 📂 CATEGORY LIST BOX */
+.category-list {
+  background: #a9c2d9;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.category-list h2 {
+  margin-bottom: 15px;
+}
+
+/* LIST STYLE */
+#categoryList {
+  list-style: none;
+  padding: 0;
+}
+
+#categoryList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 2px solid orange;
+}
+
+/* BUTTONS */
+#categoryList button {
+  margin-left: 10px;
+  padding: 5px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* EDIT BUTTON */
+#categoryList button:first-child {
+  background: blue;
+  color: white;
+}
+
+/* DELETE BUTTON */
+#categoryList button:last-child {
+  background: red;
+  color: white;
+}
